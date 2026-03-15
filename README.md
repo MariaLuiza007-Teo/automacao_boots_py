@@ -1,5 +1,5 @@
 # Automação de Cadastro de Produtos com Python
-Projeto de automação desenvolvido em **Python** para realizar o cadastro automático de produtos em um sistema web. O script utiliza **PyAutoGUI** para controlar o teclado e o mouse, simulando ações no navegador e **Pandas** para ler os dados de um arquivo CSV contendo as informações dos produtos.
+Projeto de automação desenvolvido em Python para realizar o cadastro automático de produtos em um sistema web. O script utiliza PyAutoGUI para controlar o teclado e o mouse, simulando ações no navegador e Pandas para ler os dados de um arquivo CSV contendo as informações dos produtos.
 
 ## Funcionalidades
 - Acessa automaticamente o navegador
@@ -32,7 +32,7 @@ Praticar conceitos de:
 - Integração entre dados e interface web
 
 ## Contexto do projeto
-Este projeto foi desenvolvido durante uma **jornada de aprendizado em Python** da Hashtag Treinamentos, acompanhando aulas práticas de automação. Assim, o objetivo foi aplicar, na prática, conceitos de automação de tarefas e manipulação de dados utilizando bibliotecas do ecossistema Python.
+Este projeto foi desenvolvido durante uma jornada de aprendizado em Python da Hashtag Treinamentos, acompanhando aulas práticas de automação. Assim, o objetivo foi aplicar, na prática, conceitos de automação de tarefas e manipulação de dados utilizando bibliotecas do ecossistema Python.
 
 ## Observação
 As coordenadas de clique utilizadas no script podem variar dependendo da resolução da tela ou da posição da janela do navegador. Ou seja, pode ser necessário ajustá-las para diferentes ambientes.
